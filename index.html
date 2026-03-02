@@ -1,0 +1,1461 @@
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Street Dance &amp; Breakdancing Classes in Wimbledon | JV Dance Fitness</title>
+<meta name="description" content="Award-winning street dance &amp; breakdancing classes for kids &amp; adults in Wimbledon &amp; Raynes Park, SW London. 25 years experience. DBS checked. 46 five-star reviews. Book your free trial today.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,300&display=swap" rel="stylesheet">
+
+<style>
+/* ── TOKENS ─────────────────────────────────────────────────── */
+:root {
+  --navy:    #060E1E;
+  --navy2:   #0C1A30;
+  --navy3:   #122040;
+  --orange:  #FF5C2E;
+  --orange2: #FF7A50;
+  --gold:    #FFB800;
+  --white:   #F4F2EE;
+  --grey:    #8A95A3;
+  --grey2:   #C0C8D0;
+  --electric:#3BAAFF;
+  --green:   #00C97A;
+  --ff-head: 'Bebas Neue', Impact, sans-serif;
+  --ff-body: 'DM Sans', system-ui, sans-serif;
+  --ease:    cubic-bezier(.22,.68,0,1.2);
+}
+
+/* ── RESET ──────────────────────────────────────────────────── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{background:var(--navy);color:var(--white);font-family:var(--ff-body);overflow-x:hidden;line-height:1.6}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{cursor:pointer;border:none;font-family:var(--ff-body)}
+
+/* ── UTILS ──────────────────────────────────────────────────── */
+.container{width:min(1200px,92vw);margin-inline:auto}
+.tag{display:inline-flex;align-items:center;gap:.4rem;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:.35rem .9rem;border-radius:100px}
+.tag-orange{background:rgba(255,92,46,.15);color:var(--orange);border:1px solid rgba(255,92,46,.3)}
+.tag-electric{background:rgba(59,170,255,.12);color:var(--electric);border:1px solid rgba(59,170,255,.25)}
+.tag-green{background:rgba(0,201,122,.12);color:var(--green);border:1px solid rgba(0,201,122,.25)}
+.section-label{font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--orange);margin-bottom:1rem}
+.star{color:var(--gold);font-size:1rem}
+.mention{display:inline-flex;align-items:center;gap:.3rem;font-size:.75rem;color:var(--grey);font-weight:500}
+
+/* ── NAV ────────────────────────────────────────────────────── */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  padding:1.1rem 0;
+  transition:background .3s, backdrop-filter .3s, padding .3s;
+}
+nav.scrolled{
+  background:rgba(6,14,30,.88);
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+  padding:.75rem 0;
+  border-bottom:1px solid rgba(255,255,255,.06);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between}
+.nav-logo{display:flex;align-items:center;gap:.75rem}
+.nav-logo-mark{
+  width:42px;height:42px;
+  background:var(--orange);
+  border-radius:10px;
+  display:grid;place-items:center;
+  font-family:var(--ff-head);font-size:1.4rem;color:#fff;
+  transform:rotate(-3deg);
+  transition:transform .3s var(--ease);
+}
+.nav-logo:hover .nav-logo-mark{transform:rotate(3deg) scale(1.08)}
+.nav-logo-text{font-family:var(--ff-head);font-size:1.45rem;letter-spacing:.04em;line-height:1.1}
+.nav-logo-text span{display:block;font-family:var(--ff-body);font-size:.65rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--grey);margin-top:.1rem}
+.nav-links{display:flex;align-items:center;gap:2.2rem;list-style:none}
+.nav-links a{font-size:.85rem;font-weight:500;color:var(--grey2);transition:color .2s;letter-spacing:.02em}
+.nav-links a:hover{color:var(--white)}
+.nav-cta{
+  background:var(--orange);color:#fff;
+  padding:.65rem 1.4rem;
+  border-radius:8px;
+  font-size:.85rem;font-weight:700;
+  transition:background .2s, transform .15s;
+  white-space:nowrap;
+}
+.nav-cta:hover{background:var(--orange2);transform:translateY(-1px)}
+.nav-burger{display:none;flex-direction:column;gap:5px;padding:.4rem;cursor:pointer}
+.nav-burger span{display:block;width:22px;height:2px;background:var(--white);border-radius:2px;transition:.3s}
+.mobile-menu{
+  display:none;position:fixed;inset:0;z-index:99;
+  background:rgba(6,14,30,.97);
+  padding:5rem 2rem 2rem;
+  flex-direction:column;gap:2rem;
+  align-items:center;
+}
+.mobile-menu.open{display:flex}
+.mobile-menu a{font-family:var(--ff-head);font-size:2.5rem;letter-spacing:.04em;transition:color .2s}
+.mobile-menu a:hover{color:var(--orange)}
+.mobile-close{position:absolute;top:1.4rem;right:1.4rem;font-size:1.8rem;color:var(--grey);cursor:pointer;transition:color .2s}
+.mobile-close:hover{color:var(--white)}
+
+/* ── HERO ───────────────────────────────────────────────────── */
+.hero{
+  min-height:100svh;
+  display:flex;align-items:center;
+  position:relative;overflow:hidden;
+  padding:7rem 0 5rem;
+}
+.hero-bg{
+  position:absolute;inset:0;z-index:0;
+  background:
+    radial-gradient(ellipse 70% 60% at 70% 40%, rgba(255,92,46,.12) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 50% at 20% 80%, rgba(59,170,255,.08) 0%, transparent 55%),
+    linear-gradient(160deg, #060E1E 0%, #0a1628 50%, #060E1E 100%);
+}
+.hero-grid{
+  position:absolute;inset:0;z-index:0;
+  background-image:
+    linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
+  background-size:60px 60px;
+  mask-image:linear-gradient(to bottom, transparent 0%, black 20%, black 70%, transparent 100%);
+}
+.hero-accent{
+  position:absolute;
+  width:500px;height:500px;
+  background:radial-gradient(circle, rgba(255,92,46,.15) 0%, transparent 70%);
+  top:-100px;right:-100px;
+  animation:float 8s ease-in-out infinite;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.hero-content{}
+.hero-eyebrow{display:flex;align-items:center;gap:.75rem;margin-bottom:1.5rem}
+.hero-eyebrow-line{width:32px;height:2px;background:var(--orange)}
+.hero-eyebrow-text{font-size:.75rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--orange)}
+h1{
+  font-family:var(--ff-head);
+  font-size:clamp(3.5rem, 7vw, 6.5rem);
+  line-height:.95;
+  letter-spacing:.02em;
+  margin-bottom:1.5rem;
+}
+h1 .outline{
+  -webkit-text-stroke:2px var(--white);
+  color:transparent;
+}
+h1 .accent{color:var(--orange)}
+.hero-sub{font-size:1.05rem;color:var(--grey2);max-width:500px;line-height:1.7;margin-bottom:2rem;font-weight:300}
+.hero-actions{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:2.5rem}
+.btn-primary{
+  background:var(--orange);color:#fff;
+  padding:.9rem 2rem;border-radius:10px;
+  font-size:.95rem;font-weight:700;letter-spacing:.02em;
+  display:inline-flex;align-items:center;gap:.5rem;
+  transition:background .2s, transform .15s, box-shadow .2s;
+  box-shadow:0 8px 24px rgba(255,92,46,.35);
+}
+.btn-primary:hover{background:var(--orange2);transform:translateY(-2px);box-shadow:0 12px 32px rgba(255,92,46,.45)}
+.btn-secondary{
+  color:var(--white);
+  padding:.9rem 2rem;border-radius:10px;
+  font-size:.95rem;font-weight:600;
+  border:1.5px solid rgba(255,255,255,.2);
+  display:inline-flex;align-items:center;gap:.5rem;
+  transition:border-color .2s, background .2s;
+}
+.btn-secondary:hover{border-color:rgba(255,255,255,.5);background:rgba(255,255,255,.05)}
+.hero-trust{display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap}
+.trust-item{display:flex;align-items:center;gap:.5rem;font-size:.8rem;color:var(--grey)}
+.trust-item svg{flex-shrink:0}
+.hero-visual{position:relative}
+.hero-card-main{
+  background:var(--navy2);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:20px;
+  overflow:hidden;
+  position:relative;
+}
+.hero-card-img{
+  width:100%;aspect-ratio:4/5;
+  background:linear-gradient(160deg, #1a2d4a 0%, #0d1e32 50%, #1a2d4a 100%);
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--ff-head);font-size:8rem;color:rgba(255,255,255,.06);
+  position:relative;overflow:hidden;
+}
+.hero-card-img::before{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(to bottom, transparent 40%, rgba(6,14,30,.9) 100%);
+}
+.hero-card-badge{
+  position:absolute;bottom:1.25rem;left:1.25rem;right:1.25rem;
+  background:rgba(6,14,30,.85);backdrop-filter:blur(12px);
+  border:1px solid rgba(255,255,255,.1);
+  border-radius:12px;padding:1rem 1.25rem;
+  display:flex;align-items:center;justify-content:space-between;
+}
+.hero-card-badge .rating{font-family:var(--ff-head);font-size:1.8rem;color:var(--gold)}
+.hero-card-badge .rating-meta{font-size:.75rem;color:var(--grey);line-height:1.4}
+.hero-stat-card{
+  position:absolute;top:-1.5rem;right:-1.5rem;
+  background:var(--orange);
+  border-radius:14px;padding:.9rem 1.2rem;
+  text-align:center;
+  box-shadow:0 12px 32px rgba(255,92,46,.4);
+  animation:float 6s ease-in-out infinite .5s;
+}
+.hero-stat-card .number{font-family:var(--ff-head);font-size:2.2rem;color:#fff;line-height:1}
+.hero-stat-card .label{font-size:.65rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.75);margin-top:.2rem}
+.hero-mencap{
+  position:absolute;bottom:-1.5rem;left:-1.5rem;
+  background:var(--navy2);
+  border:1px solid rgba(255,255,255,.1);
+  border-radius:12px;padding:.8rem 1rem;
+  display:flex;align-items:center;gap:.6rem;
+  box-shadow:0 8px 24px rgba(0,0,0,.4);
+  animation:float 7s ease-in-out infinite 1s;
+}
+.mencap-dot{width:8px;height:8px;background:var(--green);border-radius:50%;flex-shrink:0;box-shadow:0 0 8px var(--green)}
+.mencap-text{font-size:.7rem;font-weight:600;color:var(--grey2);line-height:1.3}
+.mencap-text strong{color:var(--white);display:block}
+.hero-shapes{position:absolute;inset:0;pointer-events:none;z-index:-1}
+.shape{position:absolute;border-radius:50%}
+.shape-1{width:200px;height:200px;background:rgba(255,92,46,.06);top:10%;left:-5%;filter:blur(40px)}
+.shape-2{width:150px;height:150px;background:rgba(59,170,255,.06);bottom:20%;right:-5%;filter:blur(30px)}
+
+/* ── NUMBERS ─────────────────────────────────────────────────── */
+.numbers{padding:4.5rem 0;border-top:1px solid rgba(255,255,255,.06);border-bottom:1px solid rgba(255,255,255,.06)}
+.numbers-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem}
+.number-item{text-align:center;padding:1.5rem}
+.number-val{
+  font-family:var(--ff-head);
+  font-size:clamp(2.5rem,4vw,4rem);
+  line-height:1;
+  background:linear-gradient(135deg, var(--white) 0%, var(--grey2) 100%);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+  margin-bottom:.4rem;
+}
+.number-val .unit{color:var(--orange);-webkit-text-fill-color:var(--orange)}
+.number-label{font-size:.75rem;font-weight:500;color:var(--grey);letter-spacing:.06em;text-transform:uppercase}
+
+/* ── CLASSES ─────────────────────────────────────────────────── */
+.classes{padding:7rem 0}
+.section-head{text-align:center;margin-bottom:4rem}
+.section-head h2{
+  font-family:var(--ff-head);
+  font-size:clamp(2.8rem,5vw,5rem);
+  line-height:1;letter-spacing:.02em;margin-bottom:1rem;
+}
+.section-head p{font-size:1rem;color:var(--grey2);max-width:540px;margin-inline:auto;font-weight:300}
+.classes-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.class-card{
+  background:var(--navy2);
+  border:1px solid rgba(255,255,255,.07);
+  border-radius:20px;
+  overflow:hidden;
+  transition:transform .3s var(--ease), border-color .3s, box-shadow .3s;
+  cursor:pointer;
+  position:relative;
+}
+.class-card:hover{
+  transform:translateY(-6px);
+  border-color:rgba(255,92,46,.3);
+  box-shadow:0 24px 48px rgba(0,0,0,.4);
+}
+.class-card-img{
+  aspect-ratio:4/3;
+  display:flex;align-items:center;justify-content:center;
+  font-size:5rem;
+  position:relative;
+  overflow:hidden;
+}
+.class-card-img::after{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(to bottom, transparent 50%, var(--navy2) 100%);
+}
+.class-card-img.kids{background:linear-gradient(135deg, #1a3050 0%, #0d1e35 100%)}
+.class-card-img.adults{background:linear-gradient(135deg, #2a1a30 0%, #1a0d20 100%)}
+.class-card-img.birthday{background:linear-gradient(135deg, #2a2010 0%, #1a1508 100%)}
+.class-card-img.schools{background:linear-gradient(135deg, #0a2820 0%, #051510 100%)}
+.class-card-img.holiday{background:linear-gradient(135deg, #101830 0%, #060e1e 100%)}
+.class-card-img.pt{background:linear-gradient(135deg, #1a1030 0%, #0d0820 100%)}
+.class-card-emoji{position:relative;z-index:1;filter:drop-shadow(0 4px 12px rgba(0,0,0,.5))}
+.class-card-body{padding:1.5rem}
+.class-card-tag{margin-bottom:.75rem}
+.class-card h3{font-family:var(--ff-head);font-size:1.6rem;letter-spacing:.03em;margin-bottom:.6rem}
+.class-card p{font-size:.85rem;color:var(--grey2);line-height:1.6;margin-bottom:1.25rem;font-weight:300}
+.class-card-meta{display:flex;align-items:center;justify-content:space-between;padding-top:1rem;border-top:1px solid rgba(255,255,255,.06)}
+.class-card-price{font-family:var(--ff-head);font-size:1.4rem;color:var(--white)}
+.class-card-price span{font-family:var(--ff-body);font-size:.7rem;color:var(--grey);font-weight:400}
+.class-card-arrow{
+  width:36px;height:36px;border-radius:50%;
+  background:rgba(255,92,46,.15);
+  display:grid;place-items:center;
+  color:var(--orange);font-size:1rem;
+  transition:background .2s, transform .2s;
+}
+.class-card:hover .class-card-arrow{background:var(--orange);color:#fff;transform:translateX(3px)}
+
+/* ── ABOUT ───────────────────────────────────────────────────── */
+.about{
+  padding:7rem 0;
+  background:linear-gradient(to bottom, var(--navy) 0%, var(--navy2) 50%, var(--navy) 100%);
+  position:relative;overflow:hidden;
+}
+.about::before{
+  content:'';position:absolute;right:-200px;top:50%;transform:translateY(-50%);
+  width:600px;height:600px;
+  background:radial-gradient(circle, rgba(59,170,255,.06) 0%, transparent 70%);
+  pointer-events:none;
+}
+.about-inner{display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:center}
+.about-visual{position:relative}
+.about-img{
+  background:var(--navy3);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:20px;
+  aspect-ratio:3/4;
+  display:flex;align-items:center;justify-content:center;
+  font-size:9rem;
+  overflow:hidden;position:relative;
+}
+.about-img::before{
+  content:'JV';
+  position:absolute;top:-20px;right:-20px;
+  font-family:var(--ff-head);font-size:14rem;
+  color:rgba(255,255,255,.02);
+  line-height:1;
+}
+.about-cred{
+  position:absolute;bottom:-1.5rem;right:-1.5rem;
+  background:linear-gradient(135deg, var(--orange) 0%, #e04018 100%);
+  border-radius:14px;padding:1rem 1.4rem;
+  text-align:center;
+  box-shadow:0 12px 32px rgba(255,92,46,.45);
+}
+.about-cred .num{font-family:var(--ff-head);font-size:2.8rem;color:#fff;line-height:1}
+.about-cred .txt{font-size:.65rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.8)}
+.about-dbs{
+  position:absolute;top:-1.5rem;left:-1.5rem;
+  background:var(--navy2);border:1px solid rgba(0,201,122,.3);
+  border-radius:12px;padding:.75rem 1rem;
+  display:flex;align-items:center;gap:.6rem;
+}
+.dbs-icon{font-size:1.2rem}
+.dbs-text{font-size:.7rem;font-weight:600;color:var(--green);line-height:1.3}
+.about-content h2{
+  font-family:var(--ff-head);
+  font-size:clamp(2.5rem,4vw,4.5rem);
+  line-height:1.05;letter-spacing:.02em;
+  margin-bottom:1.5rem;
+}
+.about-content h2 .name{color:var(--orange)}
+.about-content p{font-size:.95rem;color:var(--grey2);line-height:1.8;margin-bottom:1.2rem;font-weight:300}
+.about-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin:2rem 0}
+.badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.1);
+  border-radius:100px;padding:.4rem .9rem;
+  font-size:.78rem;font-weight:500;color:var(--grey2);
+}
+.badge svg{color:var(--orange)}
+.about-partners{margin-top:2rem;padding-top:2rem;border-top:1px solid rgba(255,255,255,.07)}
+.about-partners p{font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--grey);margin-bottom:1rem}
+.partner-logos{display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap}
+.partner-logo{
+  display:flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);
+  border-radius:8px;padding:.5rem 1rem;
+  font-size:.75rem;font-weight:600;color:var(--grey2);
+}
+
+/* ── SCHEDULE ────────────────────────────────────────────────── */
+.schedule{padding:7rem 0}
+.schedule-inner{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+.schedule-head h2{
+  font-family:var(--ff-head);
+  font-size:clamp(2.5rem,4vw,4rem);line-height:1.05;
+  letter-spacing:.02em;margin-bottom:1rem;
+}
+.schedule-head p{font-size:.95rem;color:var(--grey2);line-height:1.7;font-weight:300;margin-bottom:2rem}
+.location-card{
+  background:var(--navy2);border:1px solid rgba(255,255,255,.08);
+  border-radius:16px;padding:1.5rem;margin-bottom:1rem;
+}
+.location-card h4{font-size:1rem;font-weight:700;margin-bottom:.3rem;display:flex;align-items:center;gap:.5rem}
+.location-card p{font-size:.82rem;color:var(--grey2);line-height:1.5}
+.location-pin{color:var(--orange);font-size:1.1rem}
+.timetable{display:flex;flex-direction:column;gap:.75rem}
+.tt-item{
+  background:var(--navy2);border:1px solid rgba(255,255,255,.07);
+  border-radius:14px;padding:1.1rem 1.25rem;
+  display:grid;grid-template-columns:auto 1fr auto;
+  gap:1rem;align-items:center;
+  transition:border-color .2s, transform .2s;
+}
+.tt-item:hover{border-color:rgba(255,92,46,.25);transform:translateX(4px)}
+.tt-day{
+  font-family:var(--ff-head);font-size:1.1rem;letter-spacing:.04em;
+  background:rgba(255,92,46,.15);color:var(--orange);
+  padding:.4rem .8rem;border-radius:8px;
+  white-space:nowrap;
+}
+.tt-info h4{font-size:.9rem;font-weight:700;margin-bottom:.2rem}
+.tt-info p{font-size:.75rem;color:var(--grey);line-height:1.4}
+.tt-time{font-family:var(--ff-head);font-size:1.1rem;color:var(--electric);white-space:nowrap}
+.spots-badge{
+  display:inline-block;
+  background:rgba(0,201,122,.12);border:1px solid rgba(0,201,122,.2);
+  color:var(--green);border-radius:100px;
+  font-size:.65rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  padding:.25rem .6rem;margin-top:.3rem;
+}
+
+/* ── REVIEWS ─────────────────────────────────────────────────── */
+.reviews{
+  padding:7rem 0;
+  background:linear-gradient(to bottom, var(--navy) 0%, var(--navy2) 50%, var(--navy) 100%);
+}
+.reviews-header{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:3.5rem;flex-wrap:wrap;gap:2rem}
+.reviews-header h2{
+  font-family:var(--ff-head);
+  font-size:clamp(2.5rem,4vw,4.5rem);
+  line-height:1.05;letter-spacing:.02em;
+}
+.reviews-score{text-align:center}
+.reviews-score .big-num{
+  font-family:var(--ff-head);font-size:5rem;color:var(--gold);
+  line-height:1;display:block;
+}
+.reviews-score .stars-row{margin:.3rem 0}
+.reviews-score p{font-size:.75rem;color:var(--grey);font-weight:500}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.review-card{
+  background:var(--navy3);border:1px solid rgba(255,255,255,.07);
+  border-radius:16px;padding:1.5rem;
+  transition:transform .3s var(--ease), border-color .3s;
+  position:relative;
+}
+.review-card:hover{transform:translateY(-4px);border-color:rgba(255,184,0,.2)}
+.review-card::before{
+  content:'"';
+  position:absolute;top:.5rem;right:1rem;
+  font-family:var(--ff-head);font-size:6rem;color:rgba(255,255,255,.03);
+  line-height:1;
+}
+.review-stars{display:flex;gap:.15rem;margin-bottom:.75rem}
+.review-text{font-size:.85rem;color:var(--grey2);line-height:1.7;margin-bottom:1.25rem;font-weight:300}
+.review-author{display:flex;align-items:center;gap:.75rem}
+.review-avatar{
+  width:38px;height:38px;border-radius:50%;
+  display:grid;place-items:center;
+  font-family:var(--ff-head);font-size:1.1rem;
+  flex-shrink:0;
+}
+.review-name{font-size:.85rem;font-weight:700}
+.review-meta{font-size:.72rem;color:var(--grey);display:flex;align-items:center;gap:.4rem;margin-top:.2rem}
+.review-meta svg{color:var(--electric)}
+.google-badge{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:rgba(59,170,255,.1);border:1px solid rgba(59,170,255,.2);
+  border-radius:100px;padding:.25rem .7rem;
+  font-size:.65rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--electric);
+}
+
+/* ── PRICING ─────────────────────────────────────────────────── */
+.pricing{padding:7rem 0}
+.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3.5rem}
+.price-card{
+  background:var(--navy2);border:1px solid rgba(255,255,255,.08);
+  border-radius:20px;padding:2rem;
+  transition:transform .3s var(--ease), border-color .3s;
+  position:relative;overflow:hidden;
+}
+.price-card.featured{
+  border-color:var(--orange);
+  background:linear-gradient(160deg, rgba(255,92,46,.08) 0%, var(--navy2) 60%);
+}
+.price-card:not(.featured):hover{transform:translateY(-4px);border-color:rgba(255,255,255,.15)}
+.price-popular{
+  position:absolute;top:1.2rem;right:1.2rem;
+  background:var(--orange);color:#fff;
+  font-size:.65rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  padding:.3rem .75rem;border-radius:100px;
+}
+.price-icon{font-size:2.2rem;margin-bottom:1rem}
+.price-name{font-family:var(--ff-head);font-size:1.6rem;letter-spacing:.03em;margin-bottom:.4rem}
+.price-desc{font-size:.8rem;color:var(--grey);line-height:1.5;margin-bottom:1.5rem}
+.price-amount{margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(255,255,255,.07)}
+.price-amount .amount{font-family:var(--ff-head);font-size:3rem;color:var(--white)}
+.price-amount .period{font-size:.8rem;color:var(--grey);font-weight:400}
+.price-features{display:flex;flex-direction:column;gap:.7rem;margin-bottom:2rem}
+.price-feature{display:flex;align-items:center;gap:.6rem;font-size:.83rem;color:var(--grey2)}
+.price-feature::before{
+  content:'✓';
+  color:var(--green);font-weight:700;
+  min-width:1rem;
+}
+.btn-full{
+  width:100%;padding:.85rem;border-radius:10px;
+  font-size:.9rem;font-weight:700;
+  transition:all .2s;
+}
+.btn-full-primary{background:var(--orange);color:#fff;}
+.btn-full-primary:hover{background:var(--orange2);box-shadow:0 8px 24px rgba(255,92,46,.35)}
+.btn-full-outline{background:transparent;color:var(--white);border:1.5px solid rgba(255,255,255,.2)}
+.btn-full-outline:hover{border-color:rgba(255,255,255,.5);background:rgba(255,255,255,.05)}
+.pricing-note{text-align:center;margin-top:2rem;font-size:.82rem;color:var(--grey)}
+.pricing-note a{color:var(--orange);text-decoration:underline}
+
+/* ── CTA BAND ────────────────────────────────────────────────── */
+.cta-band{
+  padding:6rem 0;
+  background:linear-gradient(135deg, rgba(255,92,46,.15) 0%, rgba(255,92,46,.05) 50%, transparent 100%);
+  border-top:1px solid rgba(255,92,46,.15);
+  border-bottom:1px solid rgba(255,92,46,.15);
+  position:relative;overflow:hidden;
+  text-align:center;
+}
+.cta-band::before{
+  content:'FREE TRIAL';
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  font-family:var(--ff-head);font-size:20vw;
+  color:rgba(255,92,46,.04);
+  white-space:nowrap;pointer-events:none;
+}
+.cta-band h2{
+  font-family:var(--ff-head);
+  font-size:clamp(2.5rem,5vw,5.5rem);
+  line-height:1;letter-spacing:.02em;
+  margin-bottom:1rem;
+  position:relative;
+}
+.cta-band p{font-size:1rem;color:var(--grey2);max-width:480px;margin:0 auto 2.5rem;font-weight:300;position:relative}
+.cta-actions{display:flex;justify-content:center;align-items:center;gap:1.25rem;flex-wrap:wrap;position:relative}
+
+/* ── CONTACT ─────────────────────────────────────────────────── */
+.contact{padding:7rem 0}
+.contact-inner{display:grid;grid-template-columns:1fr 1.2fr;gap:5rem;align-items:start}
+.contact-info h2{
+  font-family:var(--ff-head);
+  font-size:clamp(2.2rem,3.5vw,3.8rem);
+  line-height:1.05;letter-spacing:.02em;margin-bottom:1rem;
+}
+.contact-info p{font-size:.95rem;color:var(--grey2);line-height:1.7;margin-bottom:2.5rem;font-weight:300}
+.contact-items{display:flex;flex-direction:column;gap:1.2rem}
+.contact-item{display:flex;align-items:flex-start;gap:1rem}
+.contact-item-icon{
+  width:44px;height:44px;border-radius:10px;
+  background:rgba(255,92,46,.12);
+  display:grid;place-items:center;
+  color:var(--orange);font-size:1.1rem;
+  flex-shrink:0;
+}
+.contact-item-text h4{font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--grey);margin-bottom:.3rem}
+.contact-item-text p{font-size:.95rem;color:var(--white);line-height:1.5}
+.contact-form{
+  background:var(--navy2);border:1px solid rgba(255,255,255,.08);
+  border-radius:20px;padding:2.5rem;
+}
+.contact-form h3{font-family:var(--ff-head);font-size:2rem;letter-spacing:.03em;margin-bottom:.5rem}
+.contact-form p{font-size:.85rem;color:var(--grey);margin-bottom:2rem}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
+.form-group{display:flex;flex-direction:column;gap:.5rem;margin-bottom:1rem}
+.form-group label{font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--grey2)}
+.form-group input,.form-group select,.form-group textarea{
+  background:rgba(255,255,255,.05);
+  border:1.5px solid rgba(255,255,255,.1);
+  border-radius:10px;
+  padding:.85rem 1rem;
+  color:var(--white);font-family:var(--ff-body);font-size:.9rem;
+  transition:border-color .2s, background .2s;
+  outline:none;width:100%;
+}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{
+  border-color:var(--orange);background:rgba(255,92,46,.05);
+}
+.form-group textarea{resize:vertical;min-height:100px}
+.form-group select option{background:var(--navy2)}
+.form-submit{
+  width:100%;padding:1rem;border-radius:10px;
+  background:var(--orange);color:#fff;
+  font-size:.95rem;font-weight:700;
+  transition:background .2s, transform .15s;
+}
+.form-submit:hover{background:var(--orange2);transform:translateY(-1px)}
+
+/* ── FOOTER ──────────────────────────────────────────────────── */
+footer{
+  background:var(--navy2);
+  border-top:1px solid rgba(255,255,255,.06);
+  padding:4rem 0 2rem;
+}
+.footer-top{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;margin-bottom:3rem}
+.footer-brand .nav-logo{margin-bottom:1rem}
+.footer-brand p{font-size:.82rem;color:var(--grey);line-height:1.7;max-width:280px;margin-bottom:1.5rem}
+.footer-socials{display:flex;gap:.75rem}
+.social-btn{
+  width:38px;height:38px;border-radius:8px;
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);
+  display:grid;place-items:center;
+  font-size:1rem;color:var(--grey2);
+  transition:background .2s, color .2s, border-color .2s;
+}
+.social-btn:hover{background:var(--orange);color:#fff;border-color:var(--orange)}
+.footer-col h4{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--grey);margin-bottom:1.2rem}
+.footer-links{display:flex;flex-direction:column;gap:.65rem;list-style:none}
+.footer-links a{font-size:.83rem;color:var(--grey2);transition:color .2s}
+.footer-links a:hover{color:var(--orange)}
+.footer-bottom{
+  display:flex;align-items:center;justify-content:space-between;
+  padding-top:2rem;border-top:1px solid rgba(255,255,255,.06);
+  flex-wrap:wrap;gap:1rem;
+}
+.footer-bottom p{font-size:.75rem;color:var(--grey)}
+.footer-bottom-links{display:flex;gap:1.5rem}
+.footer-bottom-links a{font-size:.75rem;color:var(--grey);transition:color .2s}
+.footer-bottom-links a:hover{color:var(--white)}
+.preview-notice{
+  background:rgba(59,170,255,.1);border:1px solid rgba(59,170,255,.25);
+  color:var(--electric);text-align:center;
+  padding:.75rem;font-size:.78rem;font-weight:600;
+  position:sticky;top:0;z-index:200;
+  display:flex;align-items:center;justify-content:center;gap:.75rem;
+}
+
+/* ── ANIMATIONS ──────────────────────────────────────────────── */
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(0,201,122,.4)}50%{box-shadow:0 0 0 8px rgba(0,201,122,0)}}
+
+.animate-on-scroll{opacity:0;transform:translateY(28px);transition:opacity .6s var(--ease), transform .6s var(--ease)}
+.animate-on-scroll.visible{opacity:1;transform:translateY(0)}
+.animate-on-scroll.delay-1{transition-delay:.1s}
+.animate-on-scroll.delay-2{transition-delay:.2s}
+.animate-on-scroll.delay-3{transition-delay:.3s}
+.animate-on-scroll.delay-4{transition-delay:.4s}
+
+/* ── RESPONSIVE ──────────────────────────────────────────────── */
+@media(max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:3rem}
+  .hero-visual{max-width:500px;margin:0 auto}
+  .about-inner{grid-template-columns:1fr;gap:3rem}
+  .about-visual{max-width:400px}
+  .schedule-inner{grid-template-columns:1fr;gap:3rem}
+  .contact-inner{grid-template-columns:1fr;gap:3rem}
+  .footer-top{grid-template-columns:1fr 1fr;gap:2rem}
+}
+@media(max-width:768px){
+  .nav-links,.nav-cta{display:none}
+  .nav-burger{display:flex}
+  .numbers-grid{grid-template-columns:repeat(2,1fr)}
+  .classes-grid{grid-template-columns:1fr}
+  .reviews-grid{grid-template-columns:1fr}
+  .pricing-grid{grid-template-columns:1fr}
+  .form-row{grid-template-columns:1fr}
+  .footer-top{grid-template-columns:1fr}
+  .reviews-header{flex-direction:column;align-items:flex-start}
+  .hero-stat-card,.hero-mencap{display:none}
+}
+@media(max-width:480px){
+  .numbers-grid{grid-template-columns:1fr 1fr}
+  .hero-actions{flex-direction:column;align-items:flex-start}
+}
+</style>
+</head>
+<body>
+
+<!-- Preview Notice -->
+<div class="preview-notice">
+  <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4m0 4h.01"/></svg>
+  <strong>PREVIEW MOCKSITE</strong> — This is a design concept for JV Dance Fitness. Not yet live.
+  <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4m0 4h.01"/></svg>
+</div>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <div class="nav-logo-mark">JV</div>
+        <div class="nav-logo-text">
+          JV Dance Fitness
+          <span>Wimbledon · Raynes Park</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#classes">Classes</a></li>
+        <li><a href="#about">About JV</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Book Free Trial →</a>
+      <div class="nav-burger" onclick="toggleMenu()" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <span class="mobile-close" onclick="toggleMenu()">✕</span>
+  <a href="#classes" onclick="toggleMenu()">Classes</a>
+  <a href="#about" onclick="toggleMenu()">About JV</a>
+  <a href="#schedule" onclick="toggleMenu()">Schedule</a>
+  <a href="#reviews" onclick="toggleMenu()">Reviews</a>
+  <a href="#pricing" onclick="toggleMenu()">Pricing</a>
+  <a href="#contact" onclick="toggleMenu()">Book Free Trial</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-accent"></div>
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <div class="hero-eyebrow-line"></div>
+          <span class="hero-eyebrow-text">Wimbledon &amp; Raynes Park, SW London</span>
+        </div>
+        <h1>
+          Street<br>
+          <span class="accent">Dance</span><br>
+          <span class="outline">&amp; Fitness</span>
+        </h1>
+        <p class="hero-sub">
+          Classes for kids &amp; adults. Breakdancing, hip hop, and street fitness 
+          with over 25 years of expertise — and a reputation that speaks for itself.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn-primary">
+            Book Your Free Trial
+            <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#classes" class="btn-secondary">
+            View Classes
+          </a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-item">
+            <svg width="16" height="16" fill="var(--gold)" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            5.0 · 46 reviews
+          </div>
+          <div class="trust-item">
+            <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="var(--green)" stroke-width="2"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            DBS Checked
+          </div>
+          <div class="trust-item">
+            <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="var(--electric)" stroke-width="2"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+            MENCAP Partner
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-shapes">
+          <div class="shape shape-1"></div>
+          <div class="shape shape-2"></div>
+        </div>
+        <div class="hero-stat-card">
+          <div class="number">25+</div>
+          <div class="label">Years<br>Experience</div>
+        </div>
+        <div class="hero-card-main">
+          <div class="hero-card-img">
+            <span class="hero-card-img-text" style="position:relative;z-index:1;font-size:5rem">🕺</span>
+          </div>
+          <div class="hero-card-badge">
+            <div>
+              <div style="display:flex;gap:.2rem;margin-bottom:.3rem">
+                <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+              </div>
+              <div class="rating-meta">46 Google Reviews · 5.0 Average</div>
+            </div>
+            <div class="rating">5.0</div>
+          </div>
+        </div>
+        <div class="hero-mencap">
+          <div class="mencap-dot"></div>
+          <div class="mencap-text">
+            <strong>MENCAP Partner</strong>
+            Inclusive fitness for all
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NUMBERS -->
+<section class="numbers">
+  <div class="container">
+    <div class="numbers-grid">
+      <div class="number-item animate-on-scroll">
+        <div class="number-val"><span class="unit">25</span>+</div>
+        <div class="number-label">Years Experience</div>
+      </div>
+      <div class="number-item animate-on-scroll delay-1">
+        <div class="number-val"><span class="unit">46</span></div>
+        <div class="number-label">5-Star Reviews</div>
+      </div>
+      <div class="number-item animate-on-scroll delay-2">
+        <div class="number-val"><span class="unit">5.0</span></div>
+        <div class="number-label">Google Rating</div>
+      </div>
+      <div class="number-item animate-on-scroll delay-3">
+        <div class="number-val"><span class="unit">7</span></div>
+        <div class="number-label">Days a Week</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLASSES -->
+<section class="classes" id="classes">
+  <div class="container">
+    <div class="section-head animate-on-scroll">
+      <div class="section-label">What We Offer</div>
+      <h2>Classes for<br><span style="color:var(--orange)">Every Body</span></h2>
+      <p>From breakdancing for kids to adult fitness, school workshops to birthday parties — there's a JV class for every age, ability, and goal.</p>
+    </div>
+    <div class="classes-grid">
+      <div class="class-card animate-on-scroll">
+        <div class="class-card-img kids">
+          <span class="class-card-emoji">👦🏾</span>
+        </div>
+        <div class="class-card-body">
+          <div class="class-card-tag"><span class="tag tag-orange">Ages 4–17</span></div>
+          <h3>Kids Street Dance</h3>
+          <p>Breakdancing, hip hop, gymnastics, and parkour movement. Small groups, maximum 13 per class, so every child gets real attention.</p>
+          <div class="class-card-meta">
+            <div class="class-card-price">From £15 <span>/ session</span></div>
+            <div class="class-card-arrow">→</div>
+          </div>
+        </div>
+      </div>
+      <div class="class-card animate-on-scroll delay-1">
+        <div class="class-card-img adults">
+          <span class="class-card-emoji">💪🏽</span>
+        </div>
+        <div class="class-card-body">
+          <div class="class-card-tag"><span class="tag tag-electric">18+</span></div>
+          <h3>Adult Dance Fitness</h3>
+          <p>A serious workout disguised as the best fun you'll have all week. Street dance styles, core conditioning, and real fitness results.</p>
+          <div class="class-card-meta">
+            <div class="class-card-price">From £20 <span>/ session</span></div>
+            <div class="class-card-arrow">→</div>
+          </div>
+        </div>
+      </div>
+      <div class="class-card animate-on-scroll delay-2">
+        <div class="class-card-img birthday">
+          <span class="class-card-emoji">🎉</span>
+        </div>
+        <div class="class-card-body">
+          <div class="class-card-tag"><span class="tag tag-orange">All Ages</span></div>
+          <h3>Birthday Parties</h3>
+          <p>The ultimate party upgrade. JV brings the moves, the energy, and the fun — your child's birthday becomes the one everyone talks about.</p>
+          <div class="class-card-meta">
+            <div class="class-card-price">From £150</div>
+            <div class="class-card-arrow">→</div>
+          </div>
+        </div>
+      </div>
+      <div class="class-card animate-on-scroll delay-3">
+        <div class="class-card-img schools">
+          <span class="class-card-emoji">🏫</span>
+        </div>
+        <div class="class-card-body">
+          <div class="class-card-tag"><span class="tag tag-green">Schools</span></div>
+          <h3>School Workshops</h3>
+          <p>Curriculum-linked dance and fitness workshops delivered directly to your school. DBS checked, fully insured, and hugely popular.</p>
+          <div class="class-card-meta">
+            <div class="class-card-price">Get a quote</div>
+            <div class="class-card-arrow">→</div>
+          </div>
+        </div>
+      </div>
+      <div class="class-card animate-on-scroll delay-1">
+        <div class="class-card-img holiday">
+          <span class="class-card-emoji">☀️</span>
+        </div>
+        <div class="class-card-body">
+          <div class="class-card-tag"><span class="tag tag-electric">Seasonal</span></div>
+          <h3>Holiday Clubs</h3>
+          <p>Half-term and summer holiday intensive dance clubs. Keep kids active, social, and learning across the school holidays.</p>
+          <div class="class-card-meta">
+            <div class="class-card-price">From £35 <span>/ day</span></div>
+            <div class="class-card-arrow">→</div>
+          </div>
+        </div>
+      </div>
+      <div class="class-card animate-on-scroll delay-2">
+        <div class="class-card-img pt">
+          <span class="class-card-emoji">🎯</span>
+        </div>
+        <div class="class-card-body">
+          <div class="class-card-tag"><span class="tag tag-orange">1-to-1</span></div>
+          <h3>Personal Training</h3>
+          <p>Individually tailored dance fitness programmes for those who want focused, private results. Your goals, your pace, your transformation.</p>
+          <div class="class-card-meta">
+            <div class="class-card-price">£65 <span>/ hour</span></div>
+            <div class="class-card-arrow">→</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-inner">
+      <div class="about-visual animate-on-scroll">
+        <div class="about-dbs">
+          <span class="dbs-icon">🛡️</span>
+          <div class="dbs-text">Enhanced DBS<br><strong>Certificate Holder</strong></div>
+        </div>
+        <div class="about-img">
+          <span style="position:relative;z-index:1;font-size:8rem">🕺</span>
+        </div>
+        <div class="about-cred">
+          <div class="num">25+</div>
+          <div class="txt">Years in<br>Dance</div>
+        </div>
+      </div>
+      <div class="about-content animate-on-scroll delay-2">
+        <div class="section-label">Meet Your Instructor</div>
+        <h2>This is<br><span class="name">Javan Mattei</span></h2>
+        <p>
+          Javan has been living and breathing dance since 1999 — from performing in the West End, television, 
+          and film, to teaching hundreds of students across South West London.
+        </p>
+        <p>
+          He founded JV Dance Fitness in 2020 with one mission: prove that fitness can be joyful. Using street dance 
+          as the vehicle, he's helped kids discover confidence, adults rediscover their bodies, and schools transform their PE.
+        </p>
+        <p>
+          His commitment to inclusion is real — a longstanding MENCAP partnership means JV brings movement to 
+          those who often get left behind by mainstream fitness.
+        </p>
+        <div class="about-badges">
+          <span class="badge">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            Enhanced DBS Checked
+          </span>
+          <span class="badge">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            5.0 Google Rating
+          </span>
+          <span class="badge">🎭 Stage, TV &amp; Film Performer</span>
+          <span class="badge">🏫 School Specialist</span>
+          <span class="badge">❤️ MENCAP Partnered</span>
+        </div>
+        <div class="about-partners">
+          <p>Trusted by</p>
+          <div class="partner-logos">
+            <div class="partner-logo">🟣 MENCAP</div>
+            <div class="partner-logo">🏫 Blossom House</div>
+            <div class="partner-logo">🏫 Park Hill Lane</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCHEDULE -->
+<section class="schedule" id="schedule">
+  <div class="container">
+    <div class="schedule-inner">
+      <div class="schedule-head animate-on-scroll">
+        <div class="section-label">Where &amp; When</div>
+        <h2>Find a<br>Class<br>Near You</h2>
+        <p>Two locations in SW London. Classes run throughout school terms following the standard school calendar.</p>
+        <div class="location-card">
+          <h4><span class="location-pin">📍</span> Lantern Arts Theatre</h4>
+          <p>Tolverne Road, Raynes Park, London SW20 8RA</p>
+        </div>
+        <div class="location-card">
+          <h4><span class="location-pin">📍</span> 22nd Wimbledon Scouts</h4>
+          <p>Motspur Park, Kingston upon Thames KT3 6LX</p>
+        </div>
+        <a href="#contact" class="btn-primary" style="margin-top:1.5rem;display:inline-flex;align-items:center;gap:.5rem">
+          Book a Free Trial
+          <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+      <div class="animate-on-scroll delay-2">
+        <div class="section-label">Current Term Schedule</div>
+        <div class="timetable">
+          <div class="tt-item">
+            <div class="tt-day">SUN</div>
+            <div class="tt-info">
+              <h4>Kids Street Dance (Lantern Arts)</h4>
+              <p>Ages 4–12 · Raynes Park SW20</p>
+              <span class="spots-badge">🟢 11 places available</span>
+            </div>
+            <div class="tt-time">08:45</div>
+          </div>
+          <div class="tt-item">
+            <div class="tt-day">SUN</div>
+            <div class="tt-info">
+              <h4>Kids Street Dance (Lantern Arts)</h4>
+              <p>Ages 10–17 · Raynes Park SW20</p>
+              <span class="spots-badge">🟢 10 places available</span>
+            </div>
+            <div class="tt-time">09:30</div>
+          </div>
+          <div class="tt-item">
+            <div class="tt-day">WED</div>
+            <div class="tt-info">
+              <h4>Kids Street Dance (Scouts Hall)</h4>
+              <p>Ages 6–14 · Motspur Park KT3</p>
+              <span class="spots-badge">🟡 9 places available</span>
+            </div>
+            <div class="tt-time">17:15</div>
+          </div>
+          <div class="tt-item">
+            <div class="tt-day">MON–SAT</div>
+            <div class="tt-info">
+              <h4>Personal Training / 1-2-1 Sessions</h4>
+              <p>All ages · Flexible location</p>
+              <span class="spots-badge">🟢 Booking available</span>
+            </div>
+            <div class="tt-time">Flexible</div>
+          </div>
+          <div class="tt-item">
+            <div class="tt-day">WEEKENDS</div>
+            <div class="tt-info">
+              <h4>Adult Dance Fitness</h4>
+              <p>18+ · Walk-in welcome · SW20</p>
+              <span class="spots-badge">🟢 Walk-ins welcome</span>
+            </div>
+            <div class="tt-time">Varies</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="container">
+    <div class="reviews-header animate-on-scroll">
+      <div>
+        <div class="section-label">What People Say</div>
+        <h2>46 Reviews.<br>One Rating: <span style="color:var(--gold)">Perfect.</span></h2>
+      </div>
+      <div class="reviews-score">
+        <span class="big-num">5.0</span>
+        <div class="stars-row">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p>46 verified Google reviews</p>
+        <span class="google-badge" style="margin-top:.5rem">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+          Google Reviews
+        </span>
+      </div>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card animate-on-scroll">
+        <div class="review-stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="review-text">"JV is a simply fantastic dance instructor and my son loves his classes. He builds a wonderful connection with the children, is kind, patient and instills confidence. The lessons are fun and energetic."</p>
+        <div class="review-author">
+          <div class="review-avatar" style="background:rgba(255,92,46,.2);color:var(--orange)">P</div>
+          <div>
+            <div class="review-name">Philippa Harris</div>
+            <div class="review-meta">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+              Google Review · Parent
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card animate-on-scroll delay-1">
+        <div class="review-stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="review-text">"My daughter has been attending JV's classes for over a year now and the progress she has made is incredible. Not just in dancing — her confidence, fitness and social skills have all improved massively."</p>
+        <div class="review-author">
+          <div class="review-avatar" style="background:rgba(59,170,255,.2);color:var(--electric)">S</div>
+          <div>
+            <div class="review-name">Sarah M.</div>
+            <div class="review-meta">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+              Google Review · Parent
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card animate-on-scroll delay-2">
+        <div class="review-stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="review-text">"Genuinely the best dance teacher I've ever had the pleasure of working with. JV has a rare gift for making every student feel capable regardless of their starting point. The adult classes are brilliant."</p>
+        <div class="review-author">
+          <div class="review-avatar" style="background:rgba(0,201,122,.15);color:var(--green)">T</div>
+          <div>
+            <div class="review-name">Tom K.</div>
+            <div class="review-meta">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+              Google Review · Adult Student
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card animate-on-scroll delay-3">
+        <div class="review-stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="review-text">"JV came into our school for a series of workshops and the children were completely captivated. He has the energy and professionalism to manage a large group while making every child feel included."</p>
+        <div class="review-author">
+          <div class="review-avatar" style="background:rgba(255,184,0,.15);color:var(--gold)">M</div>
+          <div>
+            <div class="review-name">Mrs. Davies</div>
+            <div class="review-meta">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+              Google Review · School Teacher
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card animate-on-scroll">
+        <div class="review-stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="review-text">"Booked JV for my son's 8th birthday party and it exceeded every expectation. The kids were absolutely hyped the entire time and it's all they talked about for weeks. Book him — you won't regret it."</p>
+        <div class="review-author">
+          <div class="review-avatar" style="background:rgba(255,92,46,.15);color:var(--orange)">R</div>
+          <div>
+            <div class="review-name">Rachel B.</div>
+            <div class="review-meta">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+              Google Review · Birthday Party
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card animate-on-scroll delay-1">
+        <div class="review-stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="review-text">"My shy 9-year-old has transformed in JV's class. He walks in confident, he talks about his new moves constantly. JV has a way of bringing out the best in every child, especially those who lack confidence."</p>
+        <div class="review-author">
+          <div class="review-avatar" style="background:rgba(59,170,255,.15);color:var(--electric)">L</div>
+          <div>
+            <div class="review-name">Lara C.</div>
+            <div class="review-meta">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+              Google Review · Parent
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing" id="pricing">
+  <div class="container">
+    <div class="section-head animate-on-scroll">
+      <div class="section-label">Transparent Pricing</div>
+      <h2>Simple, Honest<br><span style="color:var(--orange)">Pricing</span></h2>
+      <p>No hidden fees. No lock-in contracts. Just great classes at fair prices, with a free trial so you can try before you commit.</p>
+    </div>
+    <div class="pricing-grid">
+      <div class="price-card animate-on-scroll">
+        <div class="price-icon">👟</div>
+        <div class="price-name">Drop-In</div>
+        <div class="price-desc">Perfect for trying things out or irregular attendance</div>
+        <div class="price-amount">
+          <span class="amount">£25</span>
+          <span class="period">per session (public)</span>
+        </div>
+        <div class="price-features">
+          <div class="price-feature">No commitment required</div>
+          <div class="price-feature">Turn up any week</div>
+          <div class="price-feature">All class styles</div>
+          <div class="price-feature">Members rate: £20</div>
+        </div>
+        <button class="btn-full btn-full-outline" onclick="document.querySelector('#contact').scrollIntoView({behavior:'smooth'})">Get Started</button>
+      </div>
+      <div class="price-card featured animate-on-scroll delay-1">
+        <div class="price-popular">Most Popular</div>
+        <div class="price-icon">🔥</div>
+        <div class="price-name">Term Package</div>
+        <div class="price-desc">Best value — 12-week term following school calendar</div>
+        <div class="price-amount">
+          <span class="amount">From £180</span>
+          <span class="period">per 12-week term</span>
+        </div>
+        <div class="price-features">
+          <div class="price-feature">Save up to 25% vs drop-in</div>
+          <div class="price-feature">Guaranteed spot each week</div>
+          <div class="price-feature">Early bird discounts available</div>
+          <div class="price-feature">Family discount: 10% off</div>
+          <div class="price-feature">Multiple classes: extra 25% off</div>
+        </div>
+        <button class="btn-full btn-full-primary" onclick="document.querySelector('#contact').scrollIntoView({behavior:'smooth'})">Book Free Trial First →</button>
+      </div>
+      <div class="price-card animate-on-scroll delay-2">
+        <div class="price-icon">🎯</div>
+        <div class="price-name">Personal Training</div>
+        <div class="price-desc">1-to-1 sessions tailored to your individual goals</div>
+        <div class="price-amount">
+          <span class="amount">£65</span>
+          <span class="period">per hour</span>
+        </div>
+        <div class="price-features">
+          <div class="price-feature">Fully tailored programme</div>
+          <div class="price-feature">Flexible scheduling</div>
+          <div class="price-feature">Track progress every session</div>
+          <div class="price-feature">Adults &amp; teens welcome</div>
+        </div>
+        <button class="btn-full btn-full-outline" onclick="document.querySelector('#contact').scrollIntoView({behavior:'smooth'})">Enquire Now</button>
+      </div>
+    </div>
+    <p class="pricing-note animate-on-scroll">All new students get a <strong>free trial session</strong> before committing. <a href="#contact">Claim yours today →</a></p>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<section class="cta-band">
+  <div class="container">
+    <div class="animate-on-scroll">
+      <div class="section-label" style="justify-content:center;display:flex">Limited spots each term</div>
+      <h2>Your First Class<br>Is On Us</h2>
+      <p>No commitment. No awkward first day. Just turn up, move, and see why 46 people gave JV a perfect score.</p>
+      <div class="cta-actions">
+        <a href="#contact" class="btn-primary" style="font-size:1rem;padding:1rem 2.2rem">
+          Book Free Trial →
+        </a>
+        <a href="tel:07761901686" class="btn-secondary" style="font-size:1rem;padding:1rem 2.2rem">
+          📞 07761 901 686
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-inner">
+      <div class="animate-on-scroll">
+        <div class="section-label">Get in Touch</div>
+        <h2>Book Your<br>Free Trial<br>Today</h2>
+        <p>Ready to start? Fill in the form and JV will get back to you within 24 hours to confirm your free first session.</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-item-icon">📞</div>
+            <div class="contact-item-text">
+              <h4>Phone</h4>
+              <p><a href="tel:07761901686">07761 901 686</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">✉️</div>
+            <div class="contact-item-text">
+              <h4>Email</h4>
+              <p><a href="mailto:hello@jvdancefitness.co.uk">hello@jvdancefitness.co.uk</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">📍</div>
+            <div class="contact-item-text">
+              <h4>Primary Venue</h4>
+              <p>Lantern Arts Theatre<br>Tolverne Road, Raynes Park<br>London SW20 8RA</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">🕐</div>
+            <div class="contact-item-text">
+              <h4>Hours</h4>
+              <p>7 days a week · Classes throughout school term</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form animate-on-scroll delay-2">
+        <h3>Claim Your<br>Free Trial</h3>
+        <p>We'll confirm your spot within 24 hours.</p>
+        <div class="form-row">
+          <div class="form-group">
+            <label>First Name</label>
+            <input type="text" placeholder="e.g. Sarah">
+          </div>
+          <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" placeholder="e.g. Smith">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="your@email.com">
+        </div>
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" placeholder="07xxx xxxxxx">
+        </div>
+        <div class="form-group">
+          <label>Which class interests you?</label>
+          <select>
+            <option value="">— Select a class —</option>
+            <option>Kids Street Dance (Sunday, Raynes Park)</option>
+            <option>Kids Street Dance (Wednesday, Motspur Park)</option>
+            <option>Adult Dance Fitness</option>
+            <option>Personal Training (1-to-1)</option>
+            <option>Birthday Party</option>
+            <option>School Workshop</option>
+            <option>Holiday Club</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>How old is the student?</label>
+          <select>
+            <option value="">— Select age group —</option>
+            <option>4–7 years</option>
+            <option>8–12 years</option>
+            <option>13–17 years</option>
+            <option>18–30 years</option>
+            <option>30+ years</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Anything else?</label>
+          <textarea placeholder="Any questions, injuries to mention, or anything JV should know..."></textarea>
+        </div>
+        <button class="form-submit" onclick="handleSubmit(event)">Send My Free Trial Request →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="nav-logo">
+          <div class="nav-logo-mark" style="width:36px;height:36px;font-size:1.2rem">JV</div>
+          <div class="nav-logo-text">
+            JV Dance Fitness
+            <span>Wimbledon · Raynes Park</span>
+          </div>
+        </div>
+        <p>Making fitness fun in SW London since 2020. Street dance, breakdancing, and fitness for all ages — with 25 years of expertise behind every class.</p>
+        <div class="footer-socials">
+          <a href="https://www.facebook.com/JVDanceFitness" target="_blank" class="social-btn" aria-label="Facebook">f</a>
+          <a href="https://www.instagram.com/jvdancefitness/" target="_blank" class="social-btn" aria-label="Instagram">
+            <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="https://www.youtube.com/results?search_query=javan+mattei" target="_blank" class="social-btn" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Classes</h4>
+        <ul class="footer-links">
+          <li><a href="#classes">Kids Street Dance</a></li>
+          <li><a href="#classes">Kids Breakdancing</a></li>
+          <li><a href="#classes">Adult Fitness</a></li>
+          <li><a href="#classes">Personal Training</a></li>
+          <li><a href="#classes">Birthday Parties</a></li>
+          <li><a href="#classes">School Workshops</a></li>
+          <li><a href="#classes">Holiday Clubs</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Information</h4>
+        <ul class="footer-links">
+          <li><a href="#about">About JV</a></li>
+          <li><a href="#schedule">Schedule</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Locations</h4>
+        <ul class="footer-links">
+          <li><a href="#">Lantern Arts Theatre</a></li>
+          <li><a href="#">Raynes Park SW20 8RA</a></li>
+          <li><a href="#" style="margin-top:.5rem;display:block">22nd Wimbledon Scouts</a></li>
+          <li><a href="#">Motspur Park KT3 6LX</a></li>
+        </ul>
+        <div style="margin-top:1.5rem">
+          <h4>MENCAP Partner</h4>
+          <p style="font-size:.78rem;color:var(--grey);line-height:1.5">Proud to deliver inclusive fitness with Merton &amp; Kingston MENCAP.</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 JV Dance Fitness · Lantern Arts Theatre, Tolverne Road, Raynes Park, London SW20 8RA</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms</a>
+        <a href="#">Safeguarding</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ── NAV SCROLL BEHAVIOUR ──────────────────────────────────────────
+const navEl = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+  navEl.classList.toggle('scrolled', window.scrollY > 40);
+}, { passive: true });
+
+// ── MOBILE MENU ───────────────────────────────────────────────────
+function toggleMenu() {
+  document.getElementById('mobileMenu').classList.toggle('open');
+}
+
+// ── SCROLL ANIMATIONS ─────────────────────────────────────────────
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      observer.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
+
+// ── FORM SUBMIT ───────────────────────────────────────────────────
+function handleSubmit(e) {
+  e.preventDefault();
+  const btn = e.target;
+  btn.textContent = '✓  Request Received — JV will be in touch within 24 hours!';
+  btn.style.background = 'var(--green)';
+  btn.disabled = true;
+}
+
+// ── HERO ENTRANCE ─────────────────────────────────────────────────
+document.querySelectorAll('.hero-content > *').forEach((el, i) => {
+  el.style.opacity = '0';
+  el.style.transform = 'translateY(24px)';
+  el.style.transition = `opacity .7s ease ${i * 0.12}s, transform .7s ease ${i * 0.12}s`;
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    el.style.opacity = '1';
+    el.style.transform = 'translateY(0)';
+  }));
+});
+</script>
+</body>
+</html>
